@@ -12,7 +12,6 @@ HGhub 客户端下载：<https://github.com/Minireel/HGhub/releases>
 
 | 插件 | 能力 | 备注 |
 | --- | --- | --- |
-| `bfzy.source` 暴风资源 | 首页 / 分类 / 搜索 / 详情 / 播放 | |
 | `tangxin.vlog` 糖心Vlog | 首页 / 演员·标签 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
 | `av321.source` 321AV | 首页 / 分类 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
 | `hanime16.source` H動漫 hanime16 | 首页 / 分类 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
@@ -20,7 +19,6 @@ HGhub 客户端下载：<https://github.com/Minireel/HGhub/releases>
 | `hlws.source` 51黑料 | 首页 / 分类 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
 | `chengguo.source` 橙果短剧 | 首页 / 频道 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
 | `jisu.source` 极速追剧 | 首页 / 分类 / 搜索 / 详情 / 播放 | |
-| `kxyy.source` 开心影院 | 首页 / 分类 / 搜索 / 详情 / 播放 | 需要关闭🛩️ |
 | `dhvideo.source` 豆花电影网 | 首页 / 分类 / 搜索 / 详情 / 播放 | 首集可能要等 3 MB 播放页，之后走缓存 |
 | `auete.source` Auete影视 | 首页 / 分类 / 详情 / 播放 | 站内搜索需图形验证码，未提供搜索 |
 | `netflixgc.source` 奈飞工厂 | 首页 / 分类 / 搜索 / 详情 / 播放 | |
@@ -46,10 +44,10 @@ HGhub 客户端下载：<https://github.com/Minireel/HGhub/releases>
 | `zuida.source` 最大资源 | 首页 / 分类 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
 | `vivy.source` vivyTV | 首页 / 分类 / 榜单 / 搜索 / 详情 / 播放 | 动漫站，无需登录 |
 | `yeguo.source` 野果短剧 | 首页 / 分类 / 筛选 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」 |
+| `youzi.source` 柚子短剧 | 首页 / 分类 / 搜索 / 详情 / 播放 | 成人内容，「内容范围」选「完整」；播放前自动建立访客账户 |
 
 ```
 manifest/manifest.json      插件列表，订阅入口
-plugins/bfzy.source.js      单文件插件
 plugins/fhapi.source.js     单文件插件
 plugins/tangxin.vlog.js     单文件插件
 plugins/av321.source.js     单文件插件
@@ -58,7 +56,6 @@ plugins/juzong.source.js    单文件插件
 plugins/hlws.source.js      单文件插件
 plugins/chengguo.source.js  单文件插件
 plugins/jisu.source.js      单文件插件
-plugins/kxyy.source.js      单文件插件
 plugins/dhvideo.source.js   单文件插件
 plugins/auete.source.js     单文件插件
 plugins/netflixgc.source.js 单文件插件
@@ -83,6 +80,7 @@ plugins/zy360.source.js 单文件插件
 plugins/zuida.source.js 单文件插件
 plugins/vivy.source.js 单文件插件
 plugins/yeguo.source.js 单文件插件
+plugins/youzi.source.js 单文件插件
 ```
 
 ## 订阅
@@ -104,6 +102,6 @@ https://raw.githubusercontent.com/poisonhs/HGhub-Plugin/main/manifest/manifest.j
 ## 说明
 
 - 不需要账号，不读写片库以外的数据，插件只在被调用时运行。
-- `tangxin.vlog`、`av321.source`、`av591.source`、`cg91.source`、`hanime16.source`、`heiliao.source`、`hl365.source`、`lovebox.source`、`hlws.source`、`huangguo.source`、`chengguo.source`、`zy155.source`、`iqiyizy.source`、`ikunzy.source`、`lz.source`、`zy360.source`、`fhapi.source`、`zuida.source` 与 `yeguo.source` 声明了 `meta.mature`。HGhub 0.0.7 起该偏好改名为「内容范围」（默认「标准」隐藏，选「完整」显示；沿用原来的成人内容开关，旧设置不会丢）。
-- 数据与播放地址来自上游采集接口，站点换域名或改接口会导致插件失效；换地址时改 `plugins/bfzy.source.js` 顶部的 `API` 常量。
+- `tangxin.vlog`、`av321.source`、`av591.source`、`cg91.source`、`hanime16.source`、`heiliao.source`、`hl365.source`、`lovebox.source`、`hlws.source`、`huangguo.source`、`chengguo.source`、`youzi.source`、`zy155.source`、`iqiyizy.source`、`ikunzy.source`、`lz.source`、`zy360.source`、`fhapi.source`、`zuida.source` 与 `yeguo.source` 声明了 `meta.mature`。HGhub 0.0.7 起该偏好改名为「内容范围」（默认「标准」隐藏，选「完整」显示；沿用原来的成人内容开关，旧设置不会丢）。
+- 数据与播放地址来自上游采集接口，站点换域名或改接口会导致插件失效；换地址时改对应插件顶部的 `API` 常量。
 - 流地址有时效，播放中途失效时宿主会带 `reason: "refresh"` 重新调用插件解析。
